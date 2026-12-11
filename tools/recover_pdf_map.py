@@ -98,6 +98,7 @@ def main() -> None:
         pending = [item for item in instruments if slug(item["url"]) in failures and slug(item["url"]) not in known]
     else:
         pending = [item for item in instruments if slug(item["url"]) not in known and slug(item["url"]) not in failures]
+    pending = pending[:10]
     if not pending:
         raise SystemExit("no eligible instruments remain for this mode")
 
@@ -137,7 +138,7 @@ def main() -> None:
                     failure["retry_after"] = raw_wait or "not provided"
                     failure["retry_after_until"] = until.isoformat()
                 failures.setdefault(key, {})[language] = failure
-                failure_doc["updated_at"] = datetime.date.today().isoformat()
+                failure_doc["updated_at"] = datetime.now(timezone.utc).date().isoformat()
                 failures_path.write_text(json.dumps(failure_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 failed = True
                 break
@@ -150,7 +151,7 @@ def main() -> None:
             refs[0][1], refs[1][1], bool(item.get("inuit")),
         ])
         failures.pop(key, None)
-        failure_doc["updated_at"] = datetime.date.today().isoformat()
+        failure_doc["updated_at"] = datetime.now(timezone.utc).date().isoformat()
         failures_path.write_text(json.dumps(failure_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if not args.retry_failures and len(rows) == 10:
             break

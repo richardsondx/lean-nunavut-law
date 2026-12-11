@@ -512,6 +512,14 @@
         "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
         "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
       }
+    },
+    "hamlet-grise-fiord-continuation-order": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/hamlet-grise-fiord-continuation-order",
+        "error": "official source HTTP 429 during bounded attempt; deferred because earlier failure logging stopped before the entry was persisted",
+        "retry_after": "not captured; conservative cooldown",
+        "retry_after_until": "2026-12-11T21:21:06.690919+00:00"
+      }
     }
   },
   "updated_at": "2026-12-11"
