@@ -1,0 +1,14 @@
+{
+  "slug": "lean-nunavut-law",
+  "repo": "https://github.com/richardsondx/lean-nunavut-law",
+  "claim_issue": "https://github.com/richardsondx/lean-canadian-law/issues/251",
+  "build_state": "started",
+  "lean_version": "4.23.0",
+  "lake_version": "5.0.0",
+  "counts_pointer": "results/counts.json",
+  "shard_count": 0,
+  "build_result": "core target compiled; no generated shards exist yet",
+  "verifier_verdict": "pending",
+  "judge_verdict": "pending",
+  "updated_at": "2026-12-11"
+}

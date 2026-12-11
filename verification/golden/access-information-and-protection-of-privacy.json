@@ -1,0 +1,134 @@
+{
+  "corpus_version": 1,
+  "author_role": "Independent hand-author; not the generator",
+  "method": "Read the official English and French source PDFs directly and checked their layout-preserving pdftotext renderings. Facts below were transcribed by hand from the cited physical PDF pages; no generator output was consulted.",
+  "instrument": {
+    "title_en": "Access to Information and Protection of Privacy Act",
+    "title_fr": "Loi sur l’accès à l’information et la protection de la vie privée",
+    "chapter_en": "C.S.Nu., c. A-20",
+    "chapter_fr": "L.C.Nun., ch. A-20",
+    "official_consolidation_date": "2024-05-31",
+    "source_listing_checked": "2026-12-11",
+    "inuit_language_version_listed": false,
+    "source_pages": {
+      "listing_en": "https://www.nunavutlegislation.ca/en/consolidated-law/access-information-and-protection-privacy-act-official-consolidation",
+      "listing_fr": "https://www.nunavutlegislation.ca/fr/consolidated-law/acces-linformation-et-la-protection-de-la-vie-privee-codification-officielle-de-la",
+      "listing_inuit": null,
+      "pdf_en": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/CSNucA20_4.pdf",
+      "pdf_fr": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/LCNuncA20_1.pdf"
+    },
+    "pdf_metadata": {
+      "en": { "pages": 54, "title": "CONSOLIDATION OF", "created": "2024-09-04", "modified": "2024-09-04" },
+      "fr": { "pages": 57, "title": "CODIFICATION ADMINISTRATIVE DE LA", "created": "2024-07-29", "modified": "2024-07-29" }
+    }
+  },
+  "hand_checked_facts": {
+    "structure": [
+      {
+        "language": "en",
+        "identity": { "context": "body", "label": "1" },
+        "heading": "Purposes of this Act",
+        "subdivisions": ["(a)", "(b)", "(c)", "(d)", "(e)"],
+        "anchor": { "pdf_page": 11, "printed_page": 1 },
+        "quote": "1. The purposes of this Act are to make public bodies more accountable to the public"
+      },
+      {
+        "language": "fr",
+        "identity": { "context": "body", "label": "1" },
+        "heading": "Objet de la présente loi",
+        "subdivisions": ["a)", "b)", "c)", "d)", "e)"],
+        "anchor": { "pdf_page": 11, "printed_page": 1 },
+        "quote": "1. La présente loi a pour objet d’accroître la responsabilité des organismes publics"
+      },
+      {
+        "language": "en",
+        "identity": { "context": "body", "label": "2" },
+        "heading": "Definitions",
+        "subdivisions": ["def:applicant", "def:business day", "def:employee", "def:head", "def:law enforcement", "def:Minister of Justice", "def:offence", "def:person", "def:personal information", "def:privacy impact assessment", "def:public body", "def:record", "def:third party", "def:trade secret"],
+        "anchor": { "pdf_page": 11, "printed_page": 1 },
+        "quote": "2. In this Act,"
+      },
+      {
+        "language": "fr",
+        "identity": { "context": "body", "label": "2" },
+        "heading": "Définitions",
+        "subdivisions": ["def:document", "def:employé", "def:évaluation des facteurs relatifs à la vie privée", "def:exécution de la loi", "def:infraction", "def:jour ouvrable", "def:ministre de la Justice", "def:organisme public", "def:personne", "def:requérant", "def:responsable", "def:renseignements personnels", "def:secret industriel", "def:tiers"],
+        "anchor": { "pdf_page": 11, "printed_page": 1 },
+        "quote": "2. Les définitions qui suivent s’appliquent à la présente loi."
+      },
+      {
+        "language": "en",
+        "identity": { "context": "body", "label": "3" },
+        "heading": "Scope of the Act",
+        "subdivisions": ["(1)", "(1)(a)", "(1)(b)", "(1)(c)", "(1)(d)", "(1)(e)", "(1)(f)", "(1)(g)", "(2)", "(2)(a)", "(2)(b)", "(2)(c)", "(2)(d)", "(2)(e)", "(3)"],
+        "anchor": { "pdf_page": 12, "printed_page": 2 },
+        "quote": "3. (1) This Act applies to all records"
+      },
+      {
+        "language": "fr",
+        "identity": { "context": "body", "label": "3" },
+        "heading": "Champ d’application",
+        "subdivisions": ["(1)", "(1)(a)", "(1)(b)", "(1)(c)", "(1)(d)", "(1)(e)", "(1)(f)", "(1)(g)", "(2)", "(2)(a)", "(2)(b)", "(2)(c)", "(2)(d)", "(2)(e)", "(3)"],
+        "anchor": { "pdf_page": 12, "printed_page": 2 },
+        "quote": "3. (1) La présente loi s’applique à tous les documents"
+      },
+      {
+        "language": "en",
+        "identity": { "context": "part:1/division:A", "label": "5" },
+        "heading": "Right of access",
+        "subdivisions": ["(1)", "(2)", "(3)"],
+        "anchor": { "pdf_page": 13, "printed_page": 3 },
+        "quote": "PART 1 — ACCESS TO INFORMATION; DIVISION A — OBTAINING ACCESS TO RECORDS"
+      }
+    ],
+    "references": [
+      {
+        "language": "en",
+        "source": { "context": "body", "section": "2", "subdivision": "def:applicant" },
+        "target_kind": "internal_section",
+        "target": { "context": "body", "label": "6" },
+        "anchor": { "pdf_page": 11, "printed_page": 1 },
+        "quote": "under section 6"
+      },
+      {
+        "language": "fr",
+        "source": { "context": "body", "section": "2", "subdivision": "def:requérant" },
+        "target_kind": "internal_section",
+        "target": { "context": "body", "label": "6" },
+        "anchor": { "pdf_page": 11, "printed_page": 1 },
+        "quote": "en vertu de l’article 6"
+      },
+      {
+        "language": "en",
+        "source": { "context": "body", "section": "2", "subdivision": "def:business day" },
+        "target_kind": "external_instrument_section",
+        "target_instrument": "Public Service Act",
+        "target_label": "27",
+        "anchor": { "pdf_page": 11, "printed_page": 1 },
+        "quote": "section 27 of the Public Service Act"
+      },
+      {
+        "language": "fr",
+        "source": { "context": "body", "section": "2", "subdivision": "def:jour ouvrable" },
+        "target_kind": "external_instrument_section",
+        "target_instrument": "Loi sur la fonction publique",
+        "target_label": "27",
+        "anchor": { "pdf_page": 11, "printed_page": 1 },
+        "quote": "l’article 27 de la Loi sur la fonction publique"
+      }
+    ],
+    "historical_amendment_citation": {
+      "language": "en",
+      "source": { "context": "body", "section": "3", "subdivision": "(3)" },
+      "anchor": { "pdf_page": 12, "printed_page": 2 },
+      "quote": "S.Nu. 2020,c.15,s.147(1)",
+      "interpretation": "Citation follows the repealed subsection as amendment history. It is not a reference to a section of this Act. This sample does not contain a separately titled historical-note block."
+    }
+  },
+  "coverage_limits": {
+    "present_in_this_sample": ["English and French source PDFs", "section and subdivision structure", "Definitions", "body context", "Part and Division headings", "internal section references", "external statute references", "inline amendment-history citation"],
+    "not_present_or_not_checked_here": ["Related-provisions block", "amendments-not-in-force block", "separately titled historical-note block", "class-table references", "combined or ranged section labels", "schedule or part numbering restart/duplicate case", "Inuit Language text or an Inuit Language version listing for this instrument", "remaining sections and references outside the hand-picked sample"],
+    "full_required_golden_corpus": false,
+    "note": "This is one instrument only. It does not satisfy the project-wide requirement to cover every block type, a source instrument with an Inuit Language version, or a numbering-restart case. Add independently hand-checked samples from other raw PDFs before claiming that requirement passes."
+  }
+}

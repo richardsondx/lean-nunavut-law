@@ -11,3 +11,5 @@ jobs:
       - uses: leanprover/lean-action@v1
         with:
           use-github-cache: true
+      - name: Build NunavutLaw target
+        run: lake build NunavutLaw
