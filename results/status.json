@@ -7,12 +7,13 @@
   "lake_version": "5.0.0",
   "counts_pointer": "results/counts.json",
   "source_inventory_count": 618,
-  "pdf_map_instrument_count": 200,
+  "pdf_map_instrument_count": 210,
   "raw_pdf_cached_count": 10,
   "extraction_state": "sample only; full corpus extraction is not started",
   "shard_count": 0,
   "build_result": "core target compiled; no generated shards exist yet",
   "verifier_verdict": "pending",
   "judge_verdict": "pending",
-  "updated_at": "2026-12-11"
+  "updated_at": "2026-12-11",
+  "pdf_map_unresolved_failure_count": 64
 }

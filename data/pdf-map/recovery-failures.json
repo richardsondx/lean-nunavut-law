@@ -1,0 +1,518 @@
+{
+  "schema": 1,
+  "failures": {
+    "cemetery-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/cemetery-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "certificate-tax-arrears-regulations-official-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/certificate-tax-arrears-regulations-official-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "chesterfield-inlet-delegation-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/chesterfield-inlet-delegation-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "chesterfield-inlet-land-administration-law-exemption-order-2026": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/chesterfield-inlet-land-administration-law-exemption-order-2026",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "chesterfield-inlet-liquor-restriction-regulations": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/chesterfield-inlet-liquor-restriction-regulations",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "clyde-river-liquor-restriction-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/clyde-river-liquor-restriction-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "community-parks-order-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/community-parks-order-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "conditions-and-requirements-operating-beergarden-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/conditions-and-requirements-operating-beergarden-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "conservation-areas-regulations": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/conservation-areas-regulations",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "coral-harbour-delegation-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/coral-harbour-delegation-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "coral-harbour-housing-authority-order": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/coral-harbour-housing-authority-order",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "coral-harbour-liquor-prohibition-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/coral-harbour-liquor-prohibition-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "court-fees-regulations-official-consolidation": {
+      "fr": {
+        "source_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/droits-relatifs-aux-services-judiciaires-codification-officielle-du-reglement-sur",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "court-security-regulations": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/court-security-regulations",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "covid-19-public-emergency-leave-regulations": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/covid-19-public-emergency-leave-regulations",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "dealer-regulations": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/dealer-regulations",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "declaration-restricted-area-chesterfield-inlet": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/declaration-restricted-area-chesterfield-inlet",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "declaration-restricted-area-kimmirut": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/declaration-restricted-area-kimmirut",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "declaration-restricted-area-whale-cove": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/declaration-restricted-area-whale-cove",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "declaration-restricted-areas-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/declaration-restricted-areas-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "declaration-unregulated-area-baker-lake": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/declaration-unregulated-area-baker-lake",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "declaration-unregulated-area-kugluktuk": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/declaration-unregulated-area-kugluktuk",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "designation-compensation-association-order-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/designation-compensation-association-order-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "determination-levels-custody-order": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/determination-levels-custody-order",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "dolphin-and-union-caribou-herd-total-allowable-harvest-order": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/dolphin-and-union-caribou-herd-total-allowable-harvest-order",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "drivers-licence-demerit-point-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/drivers-licence-demerit-point-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "drivers-licence-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/drivers-licence-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "drug-schedules-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/drug-schedules-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "educational-work-experience-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/educational-work-experience-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "elections-regulations-official-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/elections-regulations-official-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "employment-young-persons-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/employment-young-persons-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "establishing-freshwater-fish-marketing-corporation-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/establishing-freshwater-fish-marketing-corporation-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "establishment-departments-and-responsibility-acts-regulations": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/establishment-departments-and-responsibility-acts-regulations",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "fees-regulations": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/fees-regulations",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "financial-responsibility-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/financial-responsibility-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "firefighters-presumption-regulations": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/firefighters-presumption-regulations",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "flag-nunavut-act-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/flag-nunavut-act-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "floral-emblem-act-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/floral-emblem-act-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "food-safety-regulations": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/food-safety-regulations",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "forest-management-act-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/forest-management-act-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "forest-management-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/forest-management-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "forest-protection-act-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/forest-protection-act-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "freshwater-fish-marketing-act-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/freshwater-fish-marketing-act-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "frustrated-contracts-act-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/frustrated-contracts-act-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "fuel-tax-act": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/fuel-tax-act",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "game-harvesting-and-possession-limits-order": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/game-harvesting-and-possession-limits-order",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "garage-keepers-lien-act-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/garage-keepers-lien-act-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "garage-keepers-lien-form-regulations-2001": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/garage-keepers-lien-form-regulations-2001",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "gas-protection-act-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/gas-protection-act-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "gas-protection-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/gas-protection-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "general-delegation-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/general-delegation-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "general-sanitation-exemption-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/general-sanitation-exemption-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "general-sanitation-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/general-sanitation-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "general-taxation-area-interest-regulations-consolidation": {
+      "fr": {
+        "source_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/interet-exigible-dans-la-zone-dimposition-generale-codification-du-reglement",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "gjoa-haven-delegation-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/gjoa-haven-delegation-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "gjoa-haven-land-administration-law-exemption-order-2025": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/gjoa-haven-land-administration-law-exemption-order-2025",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "gjoa-haven-liquor-prohibition-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/gjoa-haven-liquor-prohibition-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "grise-fiord-council-variation-order": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/grise-fiord-council-variation-order",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "guarantees-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/guarantees-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "guardianship-and-trusteeship-act-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/guardianship-and-trusteeship-act-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "guardianship-and-trusteeship-forms-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/guardianship-and-trusteeship-forms-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "guide-exemption-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/guide-exemption-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "hall-beach-liquor-restriction-regulations-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/hall-beach-liquor-restriction-regulations-consolidation",
+        "error": "failed after 3 attempts: curl: (56) The requested URL returned error: 429",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    },
+    "hamlet-arctic-bay-continuation-order-consolidation": {
+      "en": {
+        "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/hamlet-arctic-bay-continuation-order-consolidation",
+        "error": "curl exit 56 (connection reset) during first attempt; interrupted before configured retries completed; retry pending",
+        "retry_after": "not captured in earlier response; conservative 30-minute cooldown",
+        "retry_after_until": "2026-12-11T21:19:49.338669+00:00"
+      }
+    }
+  },
+  "updated_at": "2026-12-11"
+}
