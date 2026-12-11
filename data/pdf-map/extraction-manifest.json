@@ -1,0 +1,385 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "instrument": "tariff-fees-official-consolidation",
+      "language": "en",
+      "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/tariff-fees-official-consolidation",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/en/tariff-fees-official-consolidation.pdf",
+      "raw_pdf_sha256": "9511556d4d245566a20abb7640ff4b928eaa2adc07eaee9f56a664bb81a2b7d7",
+      "text_sha256": "3bf4eafbe5fe9a4717e5d5bb0458cebd25dd1ffb2a30d876052b2f81a62d3ee1",
+      "page_count": "7",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/en/tariff-fees-official-consolidation.txt"
+    },
+    {
+      "instrument": "tariff-fees-official-consolidation",
+      "language": "fr",
+      "source_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/tarif-des-honoraires-codification-officielle-du",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/fr/tariff-fees-official-consolidation.pdf",
+      "raw_pdf_sha256": "2e5eb68027fe6578b7ac3a116d6b8c11e06cbf4c8536d773ec53cf0271dcc8dd",
+      "text_sha256": "dff4960777f0355b7ae46ed4a278f172528b1bdf0117352544523fdd8e348e08",
+      "page_count": "7",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/fr/tariff-fees-official-consolidation.txt"
+    },
+    {
+      "instrument": "tax-exemption-order-official-consolidation",
+      "language": "en",
+      "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/tax-exemption-order-official-consolidation",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/en/tax-exemption-order-official-consolidation.pdf",
+      "raw_pdf_sha256": "0092a12611022f5a64dd67b7f93fa7c0d7b8dc913332731bd5b167cb951e15ae",
+      "text_sha256": "fc4027dbf1bd2777faf4e77fccfdb994d4d02fa6503ed61e88fd96bf99b89bd7",
+      "page_count": "4",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/en/tax-exemption-order-official-consolidation.txt"
+    },
+    {
+      "instrument": "tax-exemption-order-official-consolidation",
+      "language": "fr",
+      "source_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/exoneration-de-limpot-foncier-codification-officielle-de-larrete-sur-l",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/fr/tax-exemption-order-official-consolidation.pdf",
+      "raw_pdf_sha256": "b68c9e799900ef042912e0a926723ac57c163dfd6fcdc1a41d90aca1cd2810a4",
+      "text_sha256": "a43d3e59dd2e91e0d75b0a3e16a292a506aa66d5b90402837566c3767ee62c1f",
+      "page_count": "4",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/fr/tax-exemption-order-official-consolidation.txt"
+    },
+    {
+      "instrument": "tax-sales-regulations-consolidation",
+      "language": "en",
+      "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/tax-sales-regulations-consolidation",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/en/tax-sales-regulations-consolidation.pdf",
+      "raw_pdf_sha256": "b678b9e85a9cb9f756da603b701c9a57c9d9ffd27ff1d082b7d04259b97d795e",
+      "text_sha256": "6325c76ff46f4e87ca89579baa4718a993de97d905e64b78521798dc9445cd2d",
+      "page_count": "4",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/en/tax-sales-regulations-consolidation.txt"
+    },
+    {
+      "instrument": "tax-sales-regulations-consolidation",
+      "language": "fr",
+      "source_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/ventes-imposables-codification-du-reglement-sur-les",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/fr/tax-sales-regulations-consolidation.pdf",
+      "raw_pdf_sha256": "b678b9e85a9cb9f756da603b701c9a57c9d9ffd27ff1d082b7d04259b97d795e",
+      "text_sha256": "6325c76ff46f4e87ca89579baa4718a993de97d905e64b78521798dc9445cd2d",
+      "page_count": "4",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/fr/tax-sales-regulations-consolidation.txt"
+    },
+    {
+      "instrument": "technical-standards-and-safety-act-consolidation",
+      "language": "en",
+      "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/technical-standards-and-safety-act-consolidation",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/en/technical-standards-and-safety-act-consolidation.pdf",
+      "raw_pdf_sha256": "b46ce130cfefc9772b8421bb8392d79afbd3e3bab9dc084f3489608cd49c9368",
+      "text_sha256": "938090ad85ffb298b2a9131f558fce68b3c27380eea5a87f3a3cda718e87b15f",
+      "page_count": "29",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/en/technical-standards-and-safety-act-consolidation.txt"
+    },
+    {
+      "instrument": "technical-standards-and-safety-act-consolidation",
+      "language": "fr",
+      "source_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/normes-techniques-et-la-securite-codification-de-la-loi-sur-les-nev",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/fr/technical-standards-and-safety-act-consolidation.pdf",
+      "raw_pdf_sha256": "249ba0be87b2226f1a78ae17cd99380f087282096ba63f8553ebc64865594e4e",
+      "text_sha256": "a3e01cb5d89b51ac8f0288534c58d46ea7d93d5190e2ce2086146fe2a46b2f1e",
+      "page_count": "31",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/fr/technical-standards-and-safety-act-consolidation.txt"
+    },
+    {
+      "instrument": "tenants-common-act-consolidation",
+      "language": "en",
+      "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/tenants-common-act-consolidation",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/en/tenants-common-act-consolidation.pdf",
+      "raw_pdf_sha256": "7a8fd8336767beedcefc0d3770df614de438553624e875b8f1cd51cf62469719",
+      "text_sha256": "7b7a0a5dcf5e97f94b99ea93c78d72825a6d2a09eda064f834be5be6a76f16ec",
+      "page_count": "4",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/en/tenants-common-act-consolidation.txt"
+    },
+    {
+      "instrument": "tenants-common-act-consolidation",
+      "language": "fr",
+      "source_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/tenants-communs-codification-administrative-de-la-loi-sur-les",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/fr/tenants-common-act-consolidation.pdf",
+      "raw_pdf_sha256": "13f85009704a885c5b0d2d4188816120dd79bda36e3019193d90452a3bd64d8f",
+      "text_sha256": "bd8bfeed1520bfcfdb197a6ebda0b1b00f73560ea5c6b0cf69299be0aaaada0b",
+      "page_count": "4",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/fr/tenants-common-act-consolidation.txt"
+    },
+    {
+      "instrument": "tent-and-outpost-camps-food-safety-regulations-consolidation",
+      "language": "en",
+      "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/tent-and-outpost-camps-food-safety-regulations-consolidation",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/en/tent-and-outpost-camps-food-safety-regulations-consolidation.pdf",
+      "raw_pdf_sha256": "8c34a32e020a5af628d2d9affe09c264b91f2616eef38c9515bf2b6898999a38",
+      "text_sha256": "9b5b743e0ca630c4a2bbe5aa1881a6166f0d62db789503e005acc93f38fef438",
+      "page_count": "14",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/en/tent-and-outpost-camps-food-safety-regulations-consolidation.txt"
+    },
+    {
+      "instrument": "tent-and-outpost-camps-food-safety-regulations-consolidation",
+      "language": "fr",
+      "source_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/salubrite-des-aliments-dans-les-campements-de-tentes-et-les-campements-exterieurs",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/fr/tent-and-outpost-camps-food-safety-regulations-consolidation.pdf",
+      "raw_pdf_sha256": "8c34a32e020a5af628d2d9affe09c264b91f2616eef38c9515bf2b6898999a38",
+      "text_sha256": "9b5b743e0ca630c4a2bbe5aa1881a6166f0d62db789503e005acc93f38fef438",
+      "page_count": "14",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/fr/tent-and-outpost-camps-food-safety-regulations-consolidation.txt"
+    },
+    {
+      "instrument": "territorial-hospital-insurance-services-regulations-consolidation",
+      "language": "en",
+      "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/territorial-hospital-insurance-services-regulations-consolidation",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/en/territorial-hospital-insurance-services-regulations-consolidation.pdf",
+      "raw_pdf_sha256": "2ea5393b92a16d1858696e763eee55bc6d6b4665f11231cd419bc5f10728283e",
+      "text_sha256": "4088e8a71c9468952c9f6481b5375277ce4cfb4657cdfa1dd2cb4f2ada0df1b0",
+      "page_count": "12",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/en/territorial-hospital-insurance-services-regulations-consolidation.txt"
+    },
+    {
+      "instrument": "territorial-hospital-insurance-services-regulations-consolidation",
+      "language": "fr",
+      "source_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/services-dassurance-hospitalisation-du-nunavut-codification-administrative-du",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/fr/territorial-hospital-insurance-services-regulations-consolidation.pdf",
+      "raw_pdf_sha256": "9e2939bd8e0b15bb4a300adf51f3cb4462f077be583eececaf2c1d9dd17f9ec8",
+      "text_sha256": "57f02e86841601cd79022ea22aea7a5f331e36e55ccdf17613761dffc03e74cf",
+      "page_count": "12",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/fr/territorial-hospital-insurance-services-regulations-consolidation.txt"
+    },
+    {
+      "instrument": "territorial-parks-act-official-consolidation",
+      "language": "en",
+      "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/territorial-parks-act-official-consolidation",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/en/territorial-parks-act-official-consolidation.pdf",
+      "raw_pdf_sha256": "1d9c0687f804e2d0e2c4a789d8c4cc0b5aaace1cb5308cf2dd27321fce324863",
+      "text_sha256": "afa9093f161d28b3135c41ccabffad2e8485fb851f9d949f8c4010bdee74bc19",
+      "page_count": "10",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/en/territorial-parks-act-official-consolidation.txt"
+    },
+    {
+      "instrument": "territorial-parks-act-official-consolidation",
+      "language": "fr",
+      "source_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/parcs-territoriaux-codification-officielle-de-la-loi-sur-les",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/fr/territorial-parks-act-official-consolidation.pdf",
+      "raw_pdf_sha256": "fd52258e43c89c136597e01088b99153be5175d29a2ba43104a48c070655a0ec",
+      "text_sha256": "098084276f8941b7c51c8dafd0a33164a4c2ec439a18e216bb673ff16cd8762d",
+      "page_count": "10",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/fr/territorial-parks-act-official-consolidation.txt"
+    },
+    {
+      "instrument": "territorial-parks-regulations-consolidation",
+      "language": "en",
+      "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/territorial-parks-regulations-consolidation",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/en/territorial-parks-regulations-consolidation.pdf",
+      "raw_pdf_sha256": "0c6f2b7a4b1e78cadefe8b96f32471d6eceee9acf5571cfa4a24b8f22e68d52b",
+      "text_sha256": "8e6a37ec69a8fde608ce877177921ca8160ea534b165fedcbafc1282e4edff0f",
+      "page_count": "26",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/en/territorial-parks-regulations-consolidation.txt"
+    },
+    {
+      "instrument": "territorial-parks-regulations-consolidation",
+      "language": "fr",
+      "source_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/parcs-territoriaux-codification-du-reglement-sur-les",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/fr/territorial-parks-regulations-consolidation.pdf",
+      "raw_pdf_sha256": "0c6f2b7a4b1e78cadefe8b96f32471d6eceee9acf5571cfa4a24b8f22e68d52b",
+      "text_sha256": "8e6a37ec69a8fde608ce877177921ca8160ea534b165fedcbafc1282e4edff0f",
+      "page_count": "26",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/fr/territorial-parks-regulations-consolidation.txt"
+    },
+    {
+      "instrument": "time-zone-regulations",
+      "language": "en",
+      "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/time-zone-regulations",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/en/time-zone-regulations.pdf",
+      "raw_pdf_sha256": "ea0617346ec076f816e004120d704f2a5d22ace804abbe5f3a6760873aecd07b",
+      "text_sha256": "818983752cce721991da9d112c8bea873961708a8f31557ebfe70face25fb073",
+      "page_count": "1",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/en/time-zone-regulations.txt"
+    },
+    {
+      "instrument": "time-zone-regulations",
+      "language": "fr",
+      "source_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/fuseaux-horaires-reglement-sur-les",
+      "raw_pdf": "/Users/richardson/Documents/ChatGPT/lean-nunavut-law/src-data/raw/fr/time-zone-regulations.pdf",
+      "raw_pdf_sha256": "acf6970ee40978b551c57e516b7589d7e1e28105f5d082e09b31787971ece5f7",
+      "text_sha256": "f82e3004d3dcc9fbb10cd3951a99f13a4d42fb6d97329b533da6e5957fbdf5d3",
+      "page_count": "1",
+      "extractor": "Poppler pdftotext",
+      "extractor_version": "pdftotext version 26.03.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+      "arguments": [
+        "-enc",
+        "UTF-8",
+        "-layout"
+      ],
+      "page_separator": "form feed (\\f), retained",
+      "syllabics": "not extracted or formalized; source-presence metadata only",
+      "extracted_file": "src-data/extracted/fr/time-zone-regulations.txt"
+    }
+  ]
+}
