@@ -7,7 +7,7 @@
   "lake_version": "5.0.0",
   "counts_pointer": "results/counts.json",
   "source_inventory_count": 618,
-  "pdf_map_instrument_count": 470,
+  "pdf_map_instrument_count": 480,
   "raw_pdf_cached_count": 10,
   "extraction_state": "sample only; full corpus extraction is not started",
   "shard_count": 0,
