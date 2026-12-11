@@ -1,0 +1,68 @@
+{
+  "corpus_version": 1,
+  "author_role": "Independent hand-author; not the generator",
+  "method": "Transcribed by hand from the English and French official Legislation Act PDFs, physical page 1; layout-preserving extraction was used only to locate the source lines.",
+  "instrument": {
+    "title_en": "Legislation Act",
+    "title_fr": "Loi sur la législation",
+    "chapter_en": "C.S.Nu., c. L-60",
+    "chapter_fr": "L.C.Nun., ch. L-60",
+    "consolidation_date": "2026-06-11",
+    "inuit_language_version_listed": false,
+    "source_pages": {
+      "listing_en": "https://www.nunavutlegislation.ca/en/consolidated-law/legislation-act-official-consolidation",
+      "listing_fr": "https://www.nunavutlegislation.ca/fr/consolidated-law/legislation-codification-officielle-de-la-loi-sur-la",
+      "pdf_en": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/CSNu-c-L-60_1.pdf",
+      "pdf_fr": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/LCNun-ch-L-60.pdf"
+    },
+    "local_raw_paths": {
+      "en": "src-data/raw/en/legislation-act.pdf",
+      "fr": "src-data/raw/fr/legislation-act.pdf"
+    }
+  },
+  "hand_checked_facts": {
+    "deleted_provision_ranges": [
+      {
+        "language": "en",
+        "anchor": { "pdf_page": 1 },
+        "quote": "ss.91 to 147 (Related and consequential amendments), ss.148 to 150 (Coordinating amendments) and ss.151 to 155 (Repeals).",
+        "range_expressions": [
+          { "written": "91 to 147", "expanded_labels": ["91", "92", "93", "94", "95", "96", "97", "98", "99", "100", "101", "102", "103", "104", "105", "106", "107", "108", "109", "110", "111", "112", "113", "114", "115", "116", "117", "118", "119", "120", "121", "122", "123", "124", "125", "126", "127", "128", "129", "130", "131", "132", "133", "134", "135", "136", "137", "138", "139", "140", "141", "142", "143", "144", "145", "146", "147"] },
+          { "written": "148 to 150", "expanded_labels": ["148", "149", "150"] },
+          { "written": "151 to 155", "expanded_labels": ["151", "152", "153", "154", "155"] }
+        ],
+        "interpretation": "This is cover-page front matter listing provisions omitted from this consolidation, not a body reference list and not itself a related-provisions annotation block. It is a bilingual range-expansion control."
+      },
+      {
+        "language": "fr",
+        "anchor": { "pdf_page": 1 },
+        "quote": "art. 91 à 147 (Modifications connexes et corrélatives), art. 148 à 150 (Dispositions de coordination) et art. 151 à 155 (Abrogations).",
+        "range_expressions": [
+          { "written": "91 à 147", "expanded_labels": ["91", "92", "93", "94", "95", "96", "97", "98", "99", "100", "101", "102", "103", "104", "105", "106", "107", "108", "109", "110", "111", "112", "113", "114", "115", "116", "117", "118", "119", "120", "121", "122", "123", "124", "125", "126", "127", "128", "129", "130", "131", "132", "133", "134", "135", "136", "137", "138", "139", "140", "141", "142", "143", "144", "145", "146", "147"] },
+          { "written": "148 à 150", "expanded_labels": ["148", "149", "150"] },
+          { "written": "151 à 155", "expanded_labels": ["151", "152", "153", "154", "155"] }
+        ],
+        "interpretation": "The French entries correspond to the English deleted-provision ranges. These ranges describe omitted provisions in the Act, not sections present in the current consolidated body."
+      },
+      {
+        "language": "en",
+        "anchor": { "pdf_page": 1 },
+        "quote": "S.Nu. 2025,c.14,ss.2 to 8; ss.2 to 8 in force July 3, 2025",
+        "range_expressions": [{ "written": "2 to 8", "expanded_labels": ["2", "3", "4", "5", "6", "7", "8"] }],
+        "interpretation": "This range identifies provisions in an amending enactment within amendment history; it is not a section label of the Legislation Act itself."
+      },
+      {
+        "language": "fr",
+        "anchor": { "pdf_page": 1 },
+        "quote": "L.Nun. 2025, ch. 14, art. 2 à 8; art. 2 à 8 en vigueur le 3 juillet 2025",
+        "range_expressions": [{ "written": "2 à 8", "expanded_labels": ["2", "3", "4", "5", "6", "7", "8"] }],
+        "interpretation": "Bilingual counterpart to the English amendment-history range; not a section label of the Legislation Act itself."
+      }
+    ]
+  },
+  "coverage_limits": {
+    "present_in_this_sample": ["official bilingual consolidation", "English 'to' and French 'à' range expansion", "multi-range enumeration", "distinction between deleted provisions, amendment-history ranges, and operative Act sections"],
+    "not_present_or_not_checked_here": ["current-body combined/ranged cross-reference with the user's exact sample shape", "related-provisions block", "standalone amendments-not-in-force block", "historical-note block", "class table", "true numbering restart"],
+    "full_required_golden_corpus": false
+  }
+}

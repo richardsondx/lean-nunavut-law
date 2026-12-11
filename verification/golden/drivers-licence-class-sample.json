@@ -1,0 +1,43 @@
+{
+  "corpus_version": 1,
+  "author_role": "Independent hand-author; not the generator",
+  "method": "Read the linked bilingual Schedule B PDF directly and transcribed the sample by hand. This is a historical source-control case, not a current-law sample.",
+  "instrument": {
+    "title_en": "Driver's Licence Regulations",
+    "title_fr": "Règlement sur les permis de conduire",
+    "source_version": "Office consolidation, amendment list through R-042-98; PDF metadata created 2004-01-22",
+    "currentness_verified": false,
+    "official_statement_of_law": false,
+    "inuit_language_version_listed": false,
+    "pdf_url": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/Reg254.pdf",
+    "local_raw_path": "src-data/raw/en/drivers-licence-regulations-bilingual.pdf"
+  },
+  "hand_checked_facts": {
+    "schedule_context": {
+      "language_en": "SCHEDULE B (Paragraph 5(1)(b))",
+      "language_fr": "ANNEXE B [alinéa 5(1)b)]",
+      "anchor": { "pdf_page": 9, "printed_page": 8 }
+    },
+    "class_reference": {
+      "language_en": "CLASS 3 — paragraphs (a) to (c) of Class 3 of Schedule A",
+      "language_fr": "CATÉGORIE 3 — alinéas a) à c) de la catégorie 3 de l’annexe A",
+      "anchor": { "pdf_page": 9, "printed_page": 8 },
+      "quote_en": "The applicant must pass a written test of at least 10 questions based on the operation of vehicles referred to in paragraphs (a) to (c) of Class 3 of Schedule A",
+      "quote_fr": "L'auteur de la demande doit réussir une épreuve écrite d'au moins 10 questions portant sur la conduite des véhicules visés aux alinéas a) à c) de la catégorie 3 de l'annexe A.",
+      "normalized_paragraph_targets_en": ["(a)", "(b)", "(c)"],
+      "normalized_paragraph_targets_fr": ["a)", "b)", "c)"],
+      "reference_target": { "schedule": "A", "class": "3" }
+    },
+    "class_heading_as_nonsection_structure": {
+      "schedule": "B",
+      "class": "3",
+      "anchor": { "pdf_page": 9, "printed_page": 8 },
+      "interpretation": "CLASS 3 / CATÉGORIE 3 is a class subsection in a schedule. It is not an Act section designation and must not become section identity."
+    }
+  },
+  "coverage_limits": {
+    "usable_for": ["schedule context", "class reference captured outside section references", "EN 'to' and FR 'à' paragraph ranges normalized to individual paragraph labels", "nonsection class heading negative control"],
+    "does_not_satisfy": ["current official-consolidation source requirement", "strict table-grid class reference case", "combined/ranged section designation requirement"],
+    "full_required_golden_corpus": false
+  }
+}

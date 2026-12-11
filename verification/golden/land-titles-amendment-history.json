@@ -1,0 +1,90 @@
+{
+  "corpus_version": 1,
+  "author_role": "Independent hand-author; not the generator",
+  "method": "Read the current English and French official consolidation PDFs directly and transcribed the cited amendment-history page by hand; no generated data was consulted.",
+  "instrument": {
+    "title_en": "Land Titles Act",
+    "title_fr": "Loi sur les titres de biens-fonds",
+    "chapter_en": "C.S.Nu., c. L-20",
+    "chapter_fr": "L.C.Nun., ch. L-20",
+    "consolidation_date": "2026-06-11",
+    "inuit_language_version_listed": false,
+    "source_pages": {
+      "listing_en": "https://www.nunavutlegislation.ca/en/consolidated-law/land-titles-act-official-consolidation",
+      "listing_fr": "https://www.nunavutlegislation.ca/fr/consolidated-law/titres-de-biens-fonds-codification-officielle-de-la-loi-sur-les",
+      "pdf_en": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/CSNucL20_0.pdf",
+      "pdf_fr": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/LCNuncL20_0.pdf"
+    },
+    "local_raw_paths": {
+      "en": "src-data/raw/en/land-titles-act.pdf",
+      "fr": "src-data/raw/fr/land-titles-act.pdf"
+    }
+  },
+  "hand_checked_facts": {
+    "amendment_history_annotations": [
+      {
+        "language": "en",
+        "anchor": { "pdf_page": 1 },
+        "amending_act": "S.Nu. 2000, c. 15",
+        "status_annotation": "In force August 19, 2002, except s.3; s.3 NIF, Repealed: see part 1 of the January 2023 Nunavut Gazette for notice under the Legislation Act.",
+        "quote": "s.3 NIF, Repealed: see part 1 of the January 2023 Nunavut Gazette for notice under the Legislation Act.",
+        "interpretation": "This is amendment-history/status material on the Land Titles Act cover page. The reference to the Legislation Act and Gazette in this annotation is not a body section reference of Land Titles Act. It is not a separately titled 'Amendments not in force' block."
+      },
+      {
+        "language": "fr",
+        "anchor": { "pdf_page": 1 },
+        "amending_act": "L.Nun. 2000, ch. 15",
+        "status_annotation": "En vigueur le 19 août 2002, sauf art. 3; art. 3 NEV, abrogé: voir l'avis en application de la Loi sur la législation dans la partie 1 de la Gazette du Nunavut pour le mois de janvier 2023.",
+        "quote": "art. 3 NEV, Abrogé : voir l’avis en application de la Loi sur la législation dans la partie 1 de la Gazette du Nunavut pour le mois de janvier 2023.",
+        "interpretation": "This is amendment-history/status material on the Land Titles Act cover page. The cross-reference is not a body section reference of the Land Titles Act."
+      },
+      {
+        "language": "en",
+        "anchor": { "pdf_page": 1 },
+        "amending_act": "S.Nu. 2021, c. 19, s. 92",
+        "status_annotation": "s.92 NIF",
+        "quote": "s.92 NIF"
+      },
+      {
+        "language": "fr",
+        "anchor": { "pdf_page": 1 },
+        "amending_act": "L.Nun. 2021, ch. 19, art. 92",
+        "status_annotation": "art. 92 NEV",
+        "quote": "art. 92 NEV"
+      },
+      {
+        "language": "en",
+        "anchor": { "pdf_page": 1 },
+        "amending_act": "S.Nu. 2025, c. 21, s. 54",
+        "status_annotation": "s.54 NIF",
+        "quote": "s.54 NIF"
+      },
+      {
+        "language": "fr",
+        "anchor": { "pdf_page": 2 },
+        "amending_act": "L.Nun. 2025, ch. 21, art. 54",
+        "status_annotation": "art. 54 NEV",
+        "quote": "art. 54 NEV"
+      }
+    ],
+    "range_and_combination_control": [
+      {
+        "language": "en",
+        "anchor": { "pdf_page": 1 },
+        "quote": "S.Nu. 2020,c.15,s.142(1), 142(3), 145(1),(12)-(13), 146(4) and 147(1)",
+        "interpretation": "Amendment-history citation with a grouped and ranged subsection expression. This is not a section label/designation for the current Act and must not be emitted as generated section structure."
+      },
+      {
+        "language": "fr",
+        "anchor": { "pdf_page": 1 },
+        "quote": "L.Nun. 2020, ch. 15, art. 142(1), 142(3), 145(1), (12)-(13), 146(4) et 147(1)",
+        "interpretation": "Bilingual amendment-history control; grouped and ranged subsection expression is not a section label/designation for the current Act."
+      }
+    ]
+  },
+  "coverage_limits": {
+    "present_in_this_sample": ["bilingual official consolidation", "cover-page amendment-history/status annotations", "NIF/NEV marker extraction", "cross-reference ownership distinction", "combined/ranged amendment-history citation as a negative section-label control"],
+    "not_present_or_not_checked_here": ["this is not a separately headed amendments-not-in-force block", "no standalone historical-note block was located", "no actual related-provisions block was located", "class-table references", "true current-section-number restart across part or schedule contexts", "combined/ranged current section designations"],
+    "full_required_golden_corpus": false
+  }
+}

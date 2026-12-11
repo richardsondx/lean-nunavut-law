@@ -1,0 +1,136 @@
+{
+  "corpus_version": 1,
+  "author_role": "Independent hand-author; not the generator",
+  "method": "Read the official linked English, French, and Inuit-language source PDFs directly. English/French examples below were transcribed by hand from layout-preserving pdftotext output; the Inuit PDF was inspected for source existence only and was not OCRed or formalized.",
+  "instrument": {
+    "title_en": "Aboriginal Custom Adoption Recognition Act",
+    "title_fr": "Loi sur la reconnaissance de l’adoption selon les coutumes autochtones",
+    "chapter_en": "S.N.W.T. 1994, c. 26",
+    "chapter_fr": "L.T.N.-O. 1994, ch. 26",
+    "consolidation_date": "2011-05-02",
+    "is_official_consolidation": false,
+    "inuit_language_version_listed": true,
+    "inuit_language_formalized": false,
+    "source_pages": {
+      "listing_en": "https://www.nunavutlegislation.ca/en/consolidated-law/aboriginal-custom-adoption-recognition-act-consolidation",
+      "listing_fr": "https://www.nunavutlegislation.ca/fr/consolidated-law/reconnaissance-de-ladoption-selon-les-coutumes-autochtones-codification",
+      "listing_inuit": "https://www.nunavutlegislation.ca/iu/consolidated-law/nunaqaqkaasimajut-tiguarusinginnut-ilisarijauninginnut-piqujaq-katiqsuqtausimajut",
+      "pdf_en": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/conssnwt1994c26_1.pdf",
+      "pdf_fr": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/consltno1994c26_2.pdf",
+      "pdf_iu": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/iCSnucA-10.pdf"
+    },
+    "local_raw_paths": {
+      "en": "src-data/raw/en/aboriginal-custom-adoption-recognition-act.pdf",
+      "fr": "src-data/raw/fr/aboriginal-custom-adoption-recognition-act.pdf",
+      "iu": "src-data/raw/iu/aboriginal-custom-adoption-recognition-act.pdf"
+    },
+    "source_limit": "The English and French PDFs themselves say they are office consolidations prepared for convenience and are not official statements of law. The Inuit detail page/PDF establishes that a source version is listed; no claim about text correctness or syllabics extraction is made."
+  },
+  "hand_checked_facts": {
+    "structure": [
+      {
+        "language": "en",
+        "identity": { "context": "body", "label": "1" },
+        "heading": "Registrar General defined",
+        "subdivisions": [],
+        "anchor": { "pdf_page": 4, "printed_page": 1 },
+        "quote": "1. In this Act, \"Registrar General\" means the Registrar General of Vital Statistics Act."
+      },
+      {
+        "language": "fr",
+        "identity": { "context": "body", "label": "1" },
+        "heading": "Définition de « registraire général »",
+        "subdivisions": [],
+        "anchor": { "pdf_page": 4, "printed_page": 1 },
+        "quote": "1. Dans la présente loi, « registraire général » s’entend du registraire général de l’état civil, nommé en application de la Loi sur les statistiques de l’état civil."
+      },
+      {
+        "language": "en",
+        "identity": { "context": "body", "label": "2" },
+        "heading": "Application for certificate",
+        "subdivisions": ["(1)", "(2)", "(2)(a)", "(2)(b)", "(3)"],
+        "anchor": { "pdf_page": 4, "printed_page": 1 },
+        "quote": "2. (1) A person who has adopted a child in accordance with aboriginal customary law may apply"
+      },
+      {
+        "language": "fr",
+        "identity": { "context": "body", "label": "2" },
+        "heading": "Demande de certificat",
+        "subdivisions": ["(1)", "(2)", "(2)(a)", "(2)(b)", "(3)"],
+        "anchor": { "pdf_page": 4, "printed_page": 1 },
+        "quote": "2. (1) La personne qui a adopté un enfant selon le droit coutumier autochtone peut demander"
+      },
+      {
+        "language": "en",
+        "identity": { "context": "body", "label": "3" },
+        "heading": "Duties on receipt of information",
+        "subdivisions": ["(1)", "(2)", "(2)(a)", "(2)(b)", "(3)", "(4)", "(4)(a)", "(4)(b)"],
+        "anchor": { "pdf_page": 5, "printed_page": 2 },
+        "quote": "3. (1) On receipt of the information provided under subsection 2(2)"
+      },
+      {
+        "language": "fr",
+        "identity": { "context": "body", "label": "3" },
+        "heading": "Vérification des renseignements",
+        "subdivisions": ["(1)", "(2)", "(2)(a)", "(2)(b)", "(3)", "(4)"],
+        "anchor": { "pdf_page": 5, "printed_page": 2 },
+        "quote": "3. (1) À la réception des renseignements fournis en application du paragraphe 2(2)"
+      }
+    ],
+    "references": [
+      {
+        "language": "en",
+        "source": { "context": "body", "section": "1" },
+        "target_kind": "external_instrument",
+        "target_instrument": "Vital Statistics Act",
+        "anchor": { "pdf_page": 4, "printed_page": 1 },
+        "quote": "appointed under the Vital Statistics Act"
+      },
+      {
+        "language": "fr",
+        "source": { "context": "body", "section": "1" },
+        "target_kind": "external_instrument",
+        "target_instrument": "Loi sur les statistiques de l’état civil",
+        "anchor": { "pdf_page": 4, "printed_page": 1 },
+        "quote": "nommé en application de la Loi sur les statistiques de l’état civil"
+      },
+      {
+        "language": "en",
+        "source": { "context": "body", "section": "3", "subdivision": "(1)" },
+        "target_kind": "internal_section_subsection",
+        "target": { "context": "body", "label": "2", "subdivision": "(2)" },
+        "anchor": { "pdf_page": 5, "printed_page": 2 },
+        "quote": "under subsection 2(2)"
+      },
+      {
+        "language": "fr",
+        "source": { "context": "body", "section": "3", "subdivision": "(1)" },
+        "target_kind": "internal_section_subsection",
+        "target": { "context": "body", "label": "2", "subdivision": "(2)" },
+        "anchor": { "pdf_page": 5, "printed_page": 2 },
+        "quote": "en application du paragraphe 2(2)"
+      },
+      {
+        "language": "en",
+        "source": { "context": "body", "section": "4" },
+        "target_kind": "internal_section_paragraph",
+        "target": { "context": "body", "label": "3", "subdivision": "(2)(b)" },
+        "anchor": { "pdf_page": 5, "printed_page": 2 },
+        "quote": "under paragraph 3(2)(b)"
+      },
+      {
+        "language": "fr",
+        "source": { "context": "body", "section": "4" },
+        "target_kind": "internal_section_paragraph",
+        "target": { "context": "body", "label": "3", "subdivision": "(2)(b)" },
+        "anchor": { "pdf_page": 6, "printed_page": 3 },
+        "quote": "en vertu de l’alinéa 3(2)b)"
+      }
+    ]
+  },
+  "coverage_limits": {
+    "present_in_this_sample": ["bilingual English/French structure and references", "English, French, and Inuit source files listed", "Inuit source-presence flag", "subsection and paragraph references"],
+    "not_present_or_not_checked_here": ["no Inuit Language text formalization", "related-provisions block", "actual amendments-not-in-force block", "separately titled historical-note block", "class-table references", "combined or ranged section designations", "schedule/part numbering restart"],
+    "full_required_golden_corpus": false
+  }
+}

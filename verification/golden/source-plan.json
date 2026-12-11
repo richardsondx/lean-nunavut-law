@@ -1,0 +1,145 @@
+{
+  "plan_version": 1,
+  "author_role": "Independent raw-PDF sample hunt; separate from generator",
+  "checked_on": "2026-12-11",
+  "method": "For each candidate, locate its official current-listing/detail page, open the listed PDF directly, preserve the source PDF unchanged under src-data/raw/, and inspect page locations with pdftotext -layout. This is a sample-hunt record, not a corpus-wide absence finding.",
+  "cached_raw_candidates": [
+    {
+      "instrument": "Aboriginal Custom Adoption Recognition Act",
+      "language": "en",
+      "path": "src-data/raw/en/aboriginal-custom-adoption-recognition-act.pdf",
+      "detail_url": "https://www.nunavutlegislation.ca/en/consolidated-law/aboriginal-custom-adoption-recognition-act-consolidation",
+      "pdf_url": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/conssnwt1994c26_1.pdf",
+      "version": "Current to May 2, 2011",
+      "pdf_pages": 6,
+      "anchor": "physical PDF page 1, title/current-to page"
+    },
+    {
+      "instrument": "Aboriginal Custom Adoption Recognition Act",
+      "language": "fr",
+      "path": "src-data/raw/fr/aboriginal-custom-adoption-recognition-act.pdf",
+      "detail_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/reconnaissance-de-ladoption-selon-les-coutumes-autochtones-codification",
+      "pdf_url": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/consltno1994c26_2.pdf",
+      "version": "À jour le 2 mai 2011",
+      "pdf_pages": 6,
+      "anchor": "physical PDF page 1, title/current-to page"
+    },
+    {
+      "instrument": "Aboriginal Custom Adoption Recognition Act",
+      "language": "iu",
+      "path": "src-data/raw/iu/aboriginal-custom-adoption-recognition-act.pdf",
+      "detail_url": "https://www.nunavutlegislation.ca/iu/consolidated-law/nunaqaqkaasimajut-tiguarusinginnut-ilisarijauninginnut-piqujaq-katiqsuqtausimajut",
+      "pdf_url": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/iCSnucA-10.pdf",
+      "version": "Official Inuit-language source file linked from the instrument detail page; PDF metadata creation 2024-04-12",
+      "pdf_pages": 8,
+      "anchor": "physical PDF page 1 exists; no syllabics OCR or text formalization performed"
+    },
+    {
+      "instrument": "Land Titles Act",
+      "language": "en",
+      "path": "src-data/raw/en/land-titles-act.pdf",
+      "detail_url": "https://www.nunavutlegislation.ca/en/consolidated-law/land-titles-act-official-consolidation",
+      "pdf_url": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/CSNucL20_0.pdf",
+      "version": "Official consolidation dated June 11, 2026",
+      "pdf_pages": 88,
+      "anchors": ["physical page 1: amendment-history list and NIF notes", "physical pages 85-86: Schedule A rows 1-5 and Schedule B rows 1-6 (numbered table rows)", "physical page 84 / printed page 68: section 199 and its amendment citation"]
+    },
+    {
+      "instrument": "Land Titles Act",
+      "language": "fr",
+      "path": "src-data/raw/fr/land-titles-act.pdf",
+      "detail_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/titres-de-biens-fonds-codification-officielle-de-la-loi-sur-les",
+      "pdf_url": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/LCNuncL20_0.pdf",
+      "version": "Codification officielle dated June 11, 2026",
+      "pdf_pages": 89,
+      "anchors": ["physical page 1: matching amendment-history list and NIF notes", "physical page 84: section 199 and its amendment citation"]
+    },
+    {
+      "instrument": "Legislation Act",
+      "language": "en",
+      "path": "src-data/raw/en/legislation-act.pdf",
+      "detail_url": "https://www.nunavutlegislation.ca/en/consolidated-law/legislation-act-official-consolidation",
+      "pdf_url": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/CSNu-c-L-60_1.pdf",
+      "version": "Official consolidation dated June 11, 2026",
+      "pdf_pages": 58,
+      "anchors": ["physical page 44 / printed page 34: section 63(6), 'Amendments not in force'", "physical page 44 / printed page 34: section 64, requiring publication of legislative history"]
+    },
+    {
+      "instrument": "Legislation Act",
+      "language": "fr",
+      "path": "src-data/raw/fr/legislation-act.pdf",
+      "detail_url": "https://www.nunavutlegislation.ca/fr/consolidated-law/legislation-codification-officielle-de-la-loi-sur-la",
+      "pdf_url": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/LCNun-ch-L-60.pdf",
+      "version": "Codification officielle dated June 11, 2026",
+      "pdf_pages": 60,
+      "anchors": ["physical page 45 / printed page 35: section 63(6), 'Modifications non en vigueur'", "physical page 45 / printed page 35: section 64, legislative-history information"]
+    },
+    {
+      "instrument": "Driver's Licence Regulations",
+      "language": "bilingual English/French in one PDF",
+      "path": "src-data/raw/en/drivers-licence-regulations-bilingual.pdf",
+      "detail_url_en": "https://www.nunavutlegislation.ca/en/consolidated-law/drivers-licence-regulations-consolidation",
+      "detail_url_fr": "https://www.nunavutlegislation.ca/fr/consolidated-law/permis-de-conduire-codification-du-reglement-sur-les",
+      "pdf_url": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/Reg254.pdf",
+      "version": "Office consolidation; amendment list ends at R-042-98; created 2004-01-22; not verified as current law",
+      "pdf_pages": 18,
+      "anchors": ["physical page 7: Schedule A, class headings", "physical page 9: Schedule B, class and paragraph cross-references", "physical pages 9-10: English 'paragraphs (a) to (c)' and French 'alinéas a) à c)'"]
+    }
+  ],
+  "candidate_findings": [
+    {
+      "requirement": "An instrument with an Inuit Language version listed",
+      "status": "verified",
+      "instrument": "Aboriginal Custom Adoption Recognition Act",
+      "evidence": "The official English listing page has a localized Inuit-language link to the exact Inuit detail URL above, and that page links to the official iCSnucA-10.pdf file. The English/French files are current to May 2, 2011. The presence flag is verified; the Inuit text was not extracted or formalized.",
+      "usable_for_golden_corpus": true
+    },
+    {
+      "requirement": "Amendments-not-in-force block with references",
+      "status": "partially_verified_definition_only",
+      "instrument": "Legislation Act",
+      "evidence": "Sections 63(6) on physical page 44 EN / page 45 FR are titled 'Amendments not in force' / 'Modifications non en vigueur'. They say a consolidation may include information respecting amended provisions not yet in force, but that information is not part of the consolidation. This is a rule in the Act, not an example of an actual block inserted into another consolidation. Land Titles Act page 1 has NIF status notes but no separately headed amendments-not-in-force block in the sampled pages.",
+      "usable_for_golden_corpus": false
+    },
+    {
+      "requirement": "Related-provisions block and references attributed to the instrument it is about",
+      "status": "not_substantiated",
+      "evidence": "Searches of the official portal for the exact English heading 'Related Provisions' found no official current-consolidation example. The raw PDFs inspected here do not contain a separately headed related-provisions block. This is not proof that no Nunavut PDF contains one.",
+      "usable_for_golden_corpus": false
+    },
+    {
+      "requirement": "Historical-note block and references attributed to its subject instrument",
+      "status": "partial_history_material_only",
+      "instrument": "Land Titles Act",
+      "evidence": "Physical page 1 in both current official language PDFs has an 'AS AMENDED BY' amendment-history list under the Land Titles Act title, including S.Nu. 2020,c.15,s.142(1), 142(3), 145(1),(12)-(13), 146(4) and 147(1); the French page carries the corresponding citation. Physical page 84 / printed page 68 has section 199 followed by S.Nu. 2008,c.7,s.8. These are history annotations for the Land Titles Act, but the PDFs do not label them 'Historical Notes' and no separate historical-note block was verified.",
+      "usable_for_golden_corpus": false
+    },
+    {
+      "requirement": "References inside class tables recorded separately",
+      "status": "not_substantiated_strict_class_table",
+      "instrument": "Driver's Licence Regulations",
+      "evidence": "The 2004 bilingual office consolidation has class lists in Schedules A and B and references such as paragraph (a) of Class 1 of Schedule A; physical pages 9-10 also contain matching EN 'to' / FR 'à' paragraph ranges. These are class lists with cross-references, not an identified statutory class table containing section references. The source file itself says it is not an official statement of law, and its currentness is unverified.",
+      "usable_for_golden_corpus": false
+    },
+    {
+      "requirement": "Combined/ranged section labels in English and French",
+      "status": "not_substantiated_as_section_labels; ranged_citations_verified",
+      "evidence": "The sampled Land Titles Act cover page (physical page 1 in both languages) has the same amendment-history range '(12)-(13)' in the s.145 citation. The Driver's Licence Regulations (physical pages 9-10) has bilingual paragraph ranges 'to' / 'à'. No combined or ranged section heading/label was located in these sample PDFs, so they are useful parser edge cases but do not meet the requested label sample.",
+      "usable_for_golden_corpus": false
+    },
+    {
+      "requirement": "Section numbering restarts in a part/schedule context",
+      "status": "not_substantiated; negative schedule-table control verified",
+      "instrument": "Land Titles Act",
+      "evidence": "Schedule A on physical page 85 has table rows 1-5; Schedule B on physical page 86 has table rows 1-6, alongside body sections 1-199. These are numbered covenant-table rows, not legislative sections; they must not be used to claim a section-number restart. No genuine section-designation restart within a schedule or schedule part was found in the sampled PDFs.",
+      "usable_for_golden_corpus": false
+    }
+  ],
+  "limits": [
+    "This is a hand-checked sample plan, not exhaustive PDF search.",
+    "Only the Access to Information and Protection of Privacy Act pair and the specific targeted candidates above were examined.",
+    "The listed Aboriginal Custom Adoption Recognition Act version dates to 2011; it is used to establish that an Inuit version is listed, not as a currentness claim.",
+    "Driver's Licence Regulations is an old office consolidation and is excluded as a current-law coverage claim.",
+    "The mandatory golden corpus still needs raw-PDF examples of actual related-provisions and amendments-not-in-force blocks, a standalone historical-note block, a genuine class table with section references, combined/ranged section labels in both languages, and a true schedule/part section-number restart."
+  ]
+}
