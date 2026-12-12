@@ -1,0 +1,117 @@
+{
+  "files": [
+    {
+      "file": "aboriginal-custom-adoption-recognition.json",
+      "instrument": "aboriginal-custom-adoption-recognition-act-consolidation",
+      "status": "PASS",
+      "checks": [
+        "en section body|1 ok",
+        "fr section body|1 ok",
+        "en section body|2 ok",
+        "fr section body|2 ok",
+        "en section body|3 ok",
+        "fr section body|3 ok",
+        "en external ref at body:1 ok",
+        "fr external ref at body:1 ok",
+        "en internal ref body:3 -> 2 ok",
+        "fr internal ref body:3 -> 2 ok",
+        "en internal ref body:4 -> 3 ok",
+        "fr internal ref body:4 -> 3 ok"
+      ],
+      "failures": []
+    },
+    {
+      "file": "access-information-and-protection-of-privacy.json",
+      "instrument": "access-information-and-protection-privacy-act-official-consolidation",
+      "status": "PASS",
+      "checks": [
+        "en section body|1 ok",
+        "fr section body|1 ok",
+        "en section body|2 ok",
+        "fr section body|2 ok",
+        "en section body|3 ok",
+        "fr section body|3 ok",
+        "en section part:1/division:A|5 ok",
+        "en internal ref body:2 -> 6 ok",
+        "fr internal ref body:2 -> 6 ok"
+      ],
+      "failures": []
+    },
+    {
+      "file": "land-titles-amendment-history.json",
+      "instrument": "land-titles-act-official-consolidation",
+      "status": "PASS",
+      "checks": [
+        "en no amendment-citation section labels ok",
+        "en no NIF/NEV annotation text in sections ok",
+        "fr no amendment-citation section labels ok",
+        "fr no NIF/NEV annotation text in sections ok"
+      ],
+      "failures": []
+    },
+    {
+      "file": "legislation-deleted-ranges.json",
+      "instrument": "legislation-act-official-consolidation",
+      "status": "PASS",
+      "checks": [
+        "en deleted-range labels absent ok",
+        "fr deleted-range labels absent ok"
+      ],
+      "failures": []
+    },
+    {
+      "file": "boilers-margin-style.json",
+      "instrument": "boilers-and-pressure-vessels-act-consolidation",
+      "status": "PASS",
+      "checks": [
+        "en section body|1 ok",
+        "en section body|2 ok",
+        "en section body|3 ok",
+        "en internal ref body:1 -> 13 ok"
+      ],
+      "failures": []
+    },
+    {
+      "file": "mental-health-forms.json",
+      "instrument": "mental-health-regulations-consolidation",
+      "status": "PASS",
+      "checks": [
+        "en section form:1|1 ok",
+        "en section form:2|1 ok",
+        "fr section form:1|1 ok"
+      ],
+      "failures": []
+    },
+    {
+      "file": "adoption-regulations-schedule-fees.json",
+      "instrument": "adoption-regulations-consolidation",
+      "status": "PASS",
+      "checks": [
+        "en section sch:A|1 ok",
+        "en section sch:A|2 ok",
+        "en section sch:A|3 ok",
+        "en section sch:A|4 ok"
+      ],
+      "failures": []
+    },
+    {
+      "file": "drivers-licence-class-sample.json",
+      "instrument": "drivers-licence-regulations (historical office consolidation)",
+      "status": "NOT-APPLICABLE",
+      "checks": [],
+      "failures": [],
+      "reason": "The golden file documents a historical bilingual office consolidation (Reg254.pdf, amendment list through R-042-98). It is not the current consolidation in the inventory, so its facts are not checked against the generated corpus. Its class and schedule rules are covered in MODEL.md and the model audit."
+    },
+    {
+      "file": "source-plan.json",
+      "instrument": "sample hunt plan",
+      "status": "NOT-APPLICABLE",
+      "checks": [],
+      "failures": [],
+      "reason": "A planning record for the raw-PDF sample hunt, not a set of checkable facts."
+    }
+  ],
+  "passed": 7,
+  "failed": 0,
+  "not_applicable": 2
+}

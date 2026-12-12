@@ -3,3 +3,8 @@ build/
 src-data/raw/
 src-data/extracted/
 src-data/pdf-cache/
+src-data/split/
+src-data/cache.json
+src-data/generation-failures.json
+
+__pycache__/

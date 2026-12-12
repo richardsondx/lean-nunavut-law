@@ -1,4 +1,75 @@
 {
-  "state": "pending",
-  "reason": "Full PDF source cache, generated structure/reference data, and independent verification are incomplete. No coverage numbers are published."
+  "instruments": {
+    "inventory": 618,
+    "en": 614,
+    "fr": 614,
+    "inuit_listed": 19
+  },
+  "sections": 41745,
+  "sectionsByLang": {
+    "en": 21049,
+    "fr": 20696
+  },
+  "subdivisions": 168179,
+  "internalRefs": 23876,
+  "externalRefs": 9990,
+  "faults": {
+    "internal": 1593,
+    "external": 1983,
+    "namedNotInIndex": 629,
+    "namedFaultRows": 1983,
+    "duplicates": 918
+  },
+  "divergences": 845,
+  "generationFailures": [
+    {
+      "instrument": "criminal-code-canada",
+      "language": "en",
+      "stage": "source",
+      "reason": "the source PDF holds no instrument text; it points to another source (for example the federal consolidation of a federal Act)"
+    },
+    {
+      "instrument": "criminal-code-canada",
+      "language": "fr",
+      "stage": "source",
+      "reason": "the source PDF holds no instrument text; it points to another source (for example the federal consolidation of a federal Act)"
+    },
+    {
+      "instrument": "nunavut-criminal-code-review-board-establishment",
+      "language": "en",
+      "stage": "extraction",
+      "reason": "the PDF has no extractable text layer; no OCR was used, so no text was taken from it"
+    },
+    {
+      "instrument": "nunavut-criminal-code-review-board-establishment",
+      "language": "fr",
+      "stage": "extraction",
+      "reason": "the PDF has no extractable text layer; no OCR was used, so no text was taken from it"
+    },
+    {
+      "instrument": "probate-and-administration-rules-nunavut-court-justice",
+      "language": "en",
+      "stage": "source",
+      "reason": "the source PDF holds no instrument text; it points to another source (for example the federal consolidation of a federal Act)"
+    },
+    {
+      "instrument": "probate-and-administration-rules-nunavut-court-justice",
+      "language": "fr",
+      "stage": "source",
+      "reason": "the source PDF holds no instrument text; it points to another source (for example the federal consolidation of a federal Act)"
+    },
+    {
+      "instrument": "youth-criminal-justice-act-canada",
+      "language": "en",
+      "stage": "source",
+      "reason": "the source PDF holds no instrument text; it points to another source (for example the federal consolidation of a federal Act)"
+    },
+    {
+      "instrument": "youth-criminal-justice-act-canada",
+      "language": "fr",
+      "stage": "source",
+      "reason": "the source PDF holds no instrument text; it points to another source (for example the federal consolidation of a federal Act)"
+    }
+  ],
+  "shards": 197
 }

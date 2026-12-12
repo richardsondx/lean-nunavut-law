@@ -19,3 +19,25 @@ The table of contents is not enacted structure and must be excluded from section
 ## Current evidence and limits
 
 The PDF extraction step has been exercised on one English/French instrument. The independent hand-authored sample and independent raw-PDF audit are in `verification/`. They do not yet cover every block type, an Inuit-version instrument, or a part/schedule restart. No structure or reference corpus has been generated. Therefore no headline coverage totals or verification verdicts are claimed. The website explicitly warns that not all listed legislation is up to date and that consolidations not specifically marked official are unofficial convenience consolidations; each source item's status and currency notice must be retained.
+
+## Test status
+
+The full corpus run was generated on December 12, 2026. The counts are in
+`results/counts.json`. The golden corpus in `verification/golden/` holds
+nine files. Seven carry checkable facts and all seven pass
+`tools/check-golden.py`. Two files are records, not checkable facts: the
+historical Driver's Licence class sample (its PDF is not the current
+consolidation) and the source plan for the sample hunt.
+
+Three limits of this run are stated plainly:
+
+- Subdivision labels are taken from line starts in the layout text.
+  A subdivision that begins mid-line after wrapped text can be missed.
+- External references are resolved by instrument name. A name that is
+  spelled in a variant form, or a French name whose cover title was not
+  extracted cleanly, lands in the named-not-in-index list even when the
+  instrument is in the index under another form of its name.
+- Instruments that reprint other instruments, such as conventions in
+  schedules, carry the reprinted numbering in the schedule context.
+  Repeated designations inside one context are published in
+  `results/duplicates.csv`, not silently merged.
